@@ -38,9 +38,10 @@
 | -- | -- |
 | User Story ID | US 01.01.01 |
 | Description | As a rider, I want to request rides between two locations: our app can allow a rider inputs 2 Locations in different blanks one is Startpoint, and another is Endpoint, which is storing in String format.|
+
 <a id="121"/></a>
 | Type | Description |
-| -- | -- |
+| -- | -- | 
 | User Story ID | US 01.02.01 |
 | Description | As a rider, I want to see the current request I have open: After making a request, riders can see the estimated cost, start-position, end-position, and route in this request.|
 <a id="131"/></a>
