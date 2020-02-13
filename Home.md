@@ -9,4 +9,4 @@
 * Changxin Zhan - CMPUT301W20T06
 
 ## Project Part 2 Deliverables
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W20T06/MissionD/projects/1)
