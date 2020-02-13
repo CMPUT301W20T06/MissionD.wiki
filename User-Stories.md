@@ -47,7 +47,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.03.01 |
-| Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request.|
+| Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request,as well as riders.|
 <a id="141"/></a>
 | Type | Description |
 | -- | -- |
