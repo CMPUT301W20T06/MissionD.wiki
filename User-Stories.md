@@ -19,9 +19,7 @@
 
 
 ## Requests
-<h1 id="111">
-  My Header Name
-</h1>
+<h1 id="111"></h1>
 | Type | Description |
 | -- | -- |
 | User Story ID | #US 01.01.01 |
