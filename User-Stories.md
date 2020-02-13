@@ -40,22 +40,18 @@
 | Description | As a rider, I want to request rides between two locations: our app can allow a rider inputs 2 Locations in different blanks one is Startpoint, and another is Endpoint, which is storing in String format.|
 <a id="121"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.02.01 |
 | Description | As a rider, I want to see the current request I have open: After making a request, riders can see the estimated cost, start-position, end-position, and route in this request.|
 <a id="131"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.03.01 |
-| Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request,as well as riders.|
+| Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request, as well as riders.|
 <a id="141"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.04.01 |
 | Description | As a rider, I want to cancel requests: there are two cases about canceling. #1 rider cancels before pick up. #2 rider cancels before a driver accepted. if riders cancel a request, all information about this request should be discarded.|
 <a id="151"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.05.01 |
 | Description |As a rider, I want to be able to phone or email the driver who accepted a request: if driver information is already in the request(done in 01.03.01), users can click drivers then the email, and phone number should pop up.|
 <a id="161"/></a>
@@ -64,22 +60,18 @@
 | Description |As a rider, I want an estimate of a fair fare to offer to drivers, and I should be able to offer more: there should be estimated money in a request according to distance(as described in US 01.02.01). And riders have an optional choice that adds some more money to find a driver quicker.|
 <a id="171"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.07.01 |
 | Description |As a rider, I want to confirm the completion of a request and enable payment: If riders decide to add more money to find a driver quicker, there should be confirmation and let riders pay.|
 <a id="181"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.08.01 |
 | Description |As a rider, I want to cancel a ride before the rider picks me up: riders can still cancel orders until they are picked up.|
 <a id="11001"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 1.10.01 |
 | Description |As a rider, I want to see the driver's profile and ratings: if drivers accept requests, riders are able to see the ratings and profile of drivers.|
 <a id="11101"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 1.11.01 |
 | Description |As a rider, I want to rate a driver for his/her service thumbs up or thumbs down: after an order has been completed, riders can rate his or her drive by clicking the thumbs up button or thumbs down button.|
 
@@ -100,12 +92,10 @@
 | Description |As a user, I want a profile with a unique username and my contact information: use name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap).|
 <a id="321"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 03.02.01 |
 | Description |As a user, I want to edit the contact information in my profile: contact information in DB can be changed.|
 <a id="331"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 03.03.01 |
 | Description |As a user, I want to, when a username is presented for a thing, retrieve and show its contact information: once username has been clicked, the window pops up. And the contact information about this user will show on this window.|
 
@@ -141,7 +131,6 @@
 | Description |As a driver, I want to see requests that I already accepted while offline: the status of this request should be kept to make sure drivers can see it still.|
 <a id="621"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 06.02.01 |
 | Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still.|
 
@@ -153,7 +142,6 @@
 | Description |As a rider, I want to specify a start and end geo-locations on a map for a request: riders have an optional choice that they can move an icon on a map to chose start location and end location.|
 <a id="721"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 07.02.01 |
 | Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders' start and end position.|
 
@@ -165,6 +153,5 @@
 | Description |As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them: riders are able to let drivers scan their generated QR Code according to the real cost in riding.|
 <a id="812"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 08.02.01 |
 | Description |As a driver I want to scan my rider's QR-Bucks to get paid: drivers can earn money from scanning their riders' QR code.|
