@@ -12,4 +12,4 @@
 * [Product Backlog](https://github.com/CMPUT301W20T06/MissionD/wiki/User-Stories#user-stories-detailing-rationale-below)
 * [User Interface Mockup](https://github.com/CMPUT301W20T06/MissionD/wiki/User-Interface-Mockups)
 * [Object-Oriented Analysis]()
-* [Glossary and Information Sources]()
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T06/MissionD/wiki/Glossary-and-Information-Sources)
