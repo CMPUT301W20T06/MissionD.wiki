@@ -23,7 +23,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.01.01 |
-| Description | As a rider, I want to request rides between two locations: our app can allow a rider inputs 2 Locations in different blanks one is Startpoint, and another is Endpoint, which should be stored in String format.|
+| Description | As a rider, I want to request rides between two locations: our app can allow a rider inputs 2 Locations in different blanks one is Startpoint, and another is Endpoint, which is storing in String format.|
 
 | Type | Description |
 | -- | -- |
@@ -98,7 +98,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 04.01.01 |
-| Description |As a driver, I want to browse and search for open requests by geo-location: When drivers click browse, then we make drivers’ current position be the origin and search valid requests within XX km(developers can set it in the back-end).|
+| Description |As a driver, I want to browse and search for open requests by geo-location: When drivers click browse, then we make drivers' current position be the origin and search valid requests within XX km(developers can set it in the back-end).|
 
 ## Accepting
 | Type | Description |
@@ -136,7 +136,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.02.01 |
-| Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders’ start and end position.|
+| Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders' start and end position.|
 
 ## Payment
 | Type | Description |
@@ -147,4 +147,4 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.02.01 |
-| Description |As a driver I want to scan my rider's QR-Bucks to get paid: drivers can earn money from scanning their riders’ QR code.|
+| Description |As a driver I want to scan my rider's QR-Bucks to get paid: drivers can earn money from scanning their riders' QR code.|
