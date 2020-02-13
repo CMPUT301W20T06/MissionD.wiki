@@ -142,9 +142,9 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.01.01 |
-| Description |  |
+| Description |As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them: riders are able to let drivers scan their generated QR Code according to the real cost in riding.|
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.02.01 |
-| Description |  |
+| Description |As a driver I want to scan my rider's QR-Bucks to get paid: drivers can earn money from scanning their riders’ QR code.|
