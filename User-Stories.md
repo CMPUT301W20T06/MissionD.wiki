@@ -40,14 +40,17 @@
 | Description | As a rider, I want to request rides between two locations: our app can allow a rider inputs 2 Locations in different blanks one is Startpoint, and another is Endpoint, which is storing in String format.|
 <a id="121"/></a>
 | Type | Description |
+| -- | -- |
 | User Story ID | US 01.02.01 |
 | Description | As a rider, I want to see the current request I have open: After making a request, riders can see the estimated cost, start-position, end-position, and route in this request.|
 <a id="131"/></a>
 | Type | Description |
+| -- | -- |
 | User Story ID | US 01.03.01 |
 | Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request, as well as riders.|
 <a id="141"/></a>
 | Type | Description |
+| -- | -- |
 | User Story ID | US 01.04.01 |
 | Description | As a rider, I want to cancel requests: there are two cases about canceling. #1 rider cancels before pick up. #2 rider cancels before a driver accepted. if riders cancel a request, all information about this request should be discarded.|
 <a id="151"/></a>
