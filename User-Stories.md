@@ -1,4 +1,4 @@
-# User stories detailing rationale below.
+# User stories detailing the rationale below.
 
 ### Requests
 [US 01.01.01](#111)
@@ -43,7 +43,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.05.01 |
-| Description |As a rider, I want to be able to phone or email the driver who accepted a request: if driver information is already in the request(done in 01.03.01), users can click drivers then the email and phone number should pop up.|
+| Description |As a rider, I want to be able to phone or email the driver who accepted a request: if driver information is already in the request(done in 01.03.01), users can click drivers then the email, and phone number should pop up.|
 
 | Type | Description |
 | -- | -- |
@@ -58,7 +58,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.08.01 |
-| Description |  |
+| Description |As a rider, I want to cancel a ride before the rider picks me up: riders can still cancel orders until they are picked up.|
 
 | Type | Description |
 | -- | -- |
