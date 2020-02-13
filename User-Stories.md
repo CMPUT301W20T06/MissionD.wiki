@@ -12,17 +12,23 @@
 [US 1.10.01](#11001)\
 [US 1.11.01](#11101)
 ### Status
-
+[US 02.01.01](#211)
 ### User profile
-
+[US 03.01.01](#311)\
+[US 03.02.01](#321)\
+[US 03.03.01](#331)
 ### Searching
-
+[US 04.01.01](#411)
 ### Accepting
-
+[US 05.01.01](#511)\
+[US 05.02.01](#521)\
+[US 05.03.01](#531)
 ### Offline behavior
-
+[US 06.01.01](#611)\
+[US 06.01.02](#612)
 ### Location
-
+[US 07.01.01](#711)\
+[US 07.01.02](#712)
 ### Payment
 
 
@@ -67,12 +73,12 @@
 | -- | -- |
 | User Story ID | US 01.08.01 |
 | Description |As a rider, I want to cancel a ride before the rider picks me up: riders can still cancel orders until they are picked up.|
-
+<a id="11001"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 1.10.01 |
 | Description |As a rider, I want to see the driver's profile and ratings: if drivers accept requests, riders are able to see the ratings and profile of drivers.|
-
+<a id="11101"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 1.11.01 |
@@ -81,66 +87,72 @@
 
 
 ## Status
+<a id="211"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 02.01.01 |
 | Description |As a rider or driver, I want to see the status of a request that I am involved in the User profile: six status in Riders:  online, a request pending, the request has been accepted, the driver has arrived, the riding started.  Five status in Drivers:  online, accept a request, waiting for passengers, passengers picked up(the riding started).|
 
 ## User profile
+<a id="311"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.01.01 |
 | Description |As a user, I want a profile with a unique username and my contact information: use name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap).|
-
+<a id="321"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.02.01 |
 | Description |As a user, I want to edit the contact information in my profile: contact information in DB can be changed.|
-
+<a id="331"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.03.01 |
 | Description |As a user, I want to, when a username is presented for a thing, retrieve and show its contact information: once username has been clicked, the window pops up. And the contact information about this user will show on this window.|
 
 ## Searching
+<a id="411"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 04.01.01 |
 | Description |As a driver, I want to browse and search for open requests by geo-location: When drivers click browse, then we make drivers' current position be the origin and search valid requests within XX km(developers can set it in the back-end).|
 
 ## Accepting
+<a id="511"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.01.01 |
 | Description |As a driver, I want to accept a request I agree with and accept that offered payment upon completion: before I pick up a rider, I have to confirm this request and accept the estimated earning after I pick up the rider.  |
-
+<a id="521"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.02.01 |
 | Description |As a driver, I want to view the currently active request: drivers are able to see how is the processing about this current active request.|
-
+<a id="531"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.03.01 |
 | Description |As a driver, I want to be notified if my ride offer was accepted: Drivers will be notified if riders double-check and confirm their payment.|
 
 ## Offline behavior
+<a id="611"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.01.01 |
 | Description |As a driver, I want to see requests that I already accepted while offline: the status of this request should be kept to make sure drivers can see it still.|
-
+<a id="621"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.02.01 |
 | Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still.|
 
 ## Location
+<a id="711"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.01.01 |
 | Description |As a rider, I want to specify a start and end geo-locations on a map for a request: riders have an optional choice that they can move an icon on a map to chose start location and end location.|
-
+<a id="721"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.02.01 |
