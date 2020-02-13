@@ -136,7 +136,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.02.01 |
-| Description ||
+| Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders’ start and end position.|
 
 ## Payment
 | Type | Description |
