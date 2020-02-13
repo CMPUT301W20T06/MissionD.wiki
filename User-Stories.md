@@ -159,11 +159,12 @@
 | Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders' start and end position.|
 
 ## Payment
+<a id="811"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.01.01 |
 | Description |As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them: riders are able to let drivers scan their generated QR Code according to the real cost in riding.|
-
+<a id="812"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.02.01 |
