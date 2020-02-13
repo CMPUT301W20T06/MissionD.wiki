@@ -63,12 +63,12 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 1.10.01 |
-| Description |  |
+| Description |As a rider, I want to see the driver's profile and ratings: if drivers accept requests, riders are able to see the ratings and profile of drivers.|
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 1.11.01 |
-| Description |  |
+| Description |As a rider, I want to rate a driver for his/her service thumbs up or thumbs down: after an order has been completed, riders can rate his or her drive by clicking the thumbs up button or thumbs down button.|
 
 
 
