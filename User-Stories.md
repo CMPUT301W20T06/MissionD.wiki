@@ -60,7 +60,6 @@
 | Description |As a rider, I want to be able to phone or email the driver who accepted a request: if driver information is already in the request(done in 01.03.01), users can click drivers then the email, and phone number should pop up.|
 <a id="161"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 01.06.01 |
 | Description |As a rider, I want an estimate of a fair fare to offer to drivers, and I should be able to offer more: there should be estimated money in a request according to distance(as described in US 01.02.01). And riders have an optional choice that adds some more money to find a driver quicker.|
 <a id="171"/></a>
