@@ -38,8 +38,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.04.01 |
-| Description | As a rider, I want to cancel requests: there are two cases about canceling. 
-#1 rider cancels before pick up. #2 rider cancels before a driver accepted. if riders cancel request, all information about this request should be discarded.|
+| Description | As a rider, I want to cancel requests: there are two cases about canceling. #1 rider cancels before pick up. #2 rider cancels before a driver accepted. if riders cancel request, all information about this request should be discarded.|
 
 | Type | Description |
 | -- | -- |
