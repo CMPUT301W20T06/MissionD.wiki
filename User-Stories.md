@@ -98,7 +98,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 04.01.01 |
-| Description |  |
+| Description |As a driver, I want to browse and search for open requests by geo-location: When drivers click browse, then we make drivers’ current position be the origin and search valid requests within XX km(developers can set it in the back-end).|
 
 ## Accepting
 | Type | Description |
