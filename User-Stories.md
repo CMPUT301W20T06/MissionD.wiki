@@ -1,7 +1,7 @@
 # User stories detailing rationale below.
 
 ### Requests
-US 01.01.01
+[US 01.01.01](#111)
 
 ### Status
 
@@ -19,9 +19,10 @@ US 01.01.01
 
 
 ## Requests
+(#111)
 | Type | Description |
 | -- | -- |
-| User Story ID | [](#US 01.01.01) |
+| User Story ID | #US 01.01.01 |
 | Description | As a rider, I want to request rides between two locations: our app can allow a rider input 2 string which |
 
 | Type | Description |
