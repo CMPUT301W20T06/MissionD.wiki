@@ -1,20 +1,20 @@
 # User stories detailing rationale below.
 
-## Requests
+### Requests
 
-## Status
+### Status
 
-## User profile
+### User profile
 
-## Searching
+### Searching
 
-## Accepting
+### Accepting
 
-## Offline behavior
+### Offline behavior
 
-## Location
+### Location
 
-## Payment
+### Payment
 
 
 ## Requests
