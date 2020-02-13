@@ -104,39 +104,39 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.01.01 |
-| Description |  |
+| Description |As a driver, I want to accept a request I agree with and accept that offered payment upon completion: before I pick up a rider, I have to confirm this request and accept the estimated earning after I pick up the rider.  |
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.02.01 |
-| Description |  |
+| Description |As a driver, I want to view the currently active request: drivers are able to see how is the processing about this current active request.|
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 05.03.01 |
-| Description |  |
+| Description |As a driver, I want to be notified if my ride offer was accepted: Drivers will be notified if riders double-check and confirm their payment.|
 
 ## Offline behavior
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.01.01 |
-| Description |  |
+| Description |As a driver, I want to see requests that I already accepted while offline: the status of this request should be kept to make sure drivers can see it still.|
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.02.01 |
-| Description |  |
+| Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still.|
 
 ## Location
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.01.01 |
-| Description |  |
+| Description |As a rider, I want to specify a start and end geo-locations on a map for a request: riders have an optional choice that they can move an icon on a map to chose start location and end location.|
 
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.02.01 |
-| Description |  |
+| Description ||
 
 ## Payment
 | Type | Description |
