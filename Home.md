@@ -10,3 +10,4 @@
 
 ## Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W20T06/MissionD/wiki/User-Stories#user-stories-detailing-rationale-below)
+* [User Interface Mockup](https://github.com/CMPUT301W20T06/MissionD/wiki/User-Interface-Mockups)
