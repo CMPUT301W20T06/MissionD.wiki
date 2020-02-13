@@ -76,14 +76,13 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 02.01.01 |
-| Description |As a rider or driver, I want to see the status of a request that I am involved in User profile:6 status in Riders:  online, a request pending, the request has been accepted, the driver has arrived, the riding started.  5 status in Drivers:  online, accept a request, waiting for passengers, passengers picked up(the riding started).|
+| Description |As a rider or driver, I want to see the status of a request that I am involved in the User profile: six status in Riders:  online, a request pending, the request has been accepted, the driver has arrived, the riding started.  Five status in Drivers:  online, accept a request, waiting for passengers, passengers picked up(the riding started).|
 
 ## User profile
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.01.01 |
-| Description |As a user, I want a profile with a unique username and my contact information:
-use name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap).|
+| Description |As a user, I want a profile with a unique username and my contact information: use name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap).|
 
 | Type | Description |
 | -- | -- |
