@@ -19,11 +19,10 @@ US 01.01.01
 
 
 ## Requests
-|[](#1-1-1) Type | Description |
+|[111](#111) Type | Description |
 | -- | -- |
 | User Story ID | US 01.01.01 |
-| Description | As a rider, I want to request rides between two locations: our app can allow a rider input 2 string which 
-|
+| Description | As a rider, I want to request rides between two locations: our app can allow a rider input 2 string which |
 
 | Type | Description |
 | -- | -- |
