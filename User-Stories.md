@@ -22,7 +22,7 @@
 <a id="111"/></a>
 | Type | Description |
 | -- | -- |
-| User Story ID | #US 01.01.01 |
+| User Story ID | US 01.01.01 |
 | Description | As a rider, I want to request rides between two locations: our app can allow a rider inputs 2 Locations in different blanks one is Startpoint, and another is Endpoint, which should be stored in String format.|
 
 | Type | Description |
