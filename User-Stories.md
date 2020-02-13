@@ -114,12 +114,10 @@
 | Description |As a driver, I want to accept a request I agree with and accept that offered payment upon completion: before I pick up a rider, I have to confirm this request and accept the estimated earning after I pick up the rider.  |
 <a id="521"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 05.02.01 |
 | Description |As a driver, I want to view the currently active request: drivers are able to see how is the processing about this current active request.|
 <a id="531"/></a>
 | Type | Description |
-| -- | -- |
 | User Story ID | US 05.03.01 |
 | Description |As a driver, I want to be notified if my ride offer was accepted: Drivers will be notified if riders double-check and confirm their payment.|
 
