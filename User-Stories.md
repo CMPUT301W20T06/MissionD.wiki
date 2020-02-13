@@ -87,7 +87,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.02.01 |
-| Description |  |
+| Description |As a user, I want to edit the contact information in my profile: contact information in DB can be changed.|
 
 | Type | Description |
 | -- | -- |
