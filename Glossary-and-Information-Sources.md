@@ -1,6 +1,6 @@
 # Terminology
 
-# Reference Links
+# Reference and Useful Links
 
 # License
 Copyright (c) 2020 CMPUT301W20T06
