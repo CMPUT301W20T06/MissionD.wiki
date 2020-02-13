@@ -21,7 +21,7 @@ US 01.01.01
 ## Requests
 | Type | Description |
 | -- | -- |
-| User Story ID | (#US 01.01.01) |
+| User Story ID | [](#US 01.01.01) |
 | Description | As a rider, I want to request rides between two locations: our app can allow a rider input 2 string which |
 
 | Type | Description |
