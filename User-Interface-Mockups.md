@@ -1,4 +1,4 @@
-# Story Board Screen Descriptions
+## Story Board Screen Descriptions
 
 
-# Story Board Use Case Flows:
+## Story Board Use Case Flows:
