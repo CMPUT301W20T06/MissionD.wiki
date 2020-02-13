@@ -20,6 +20,10 @@
 ## Requests
 
 ## Status
+| Type | Description |
+| -- | -- |
+| User Story ID | xxxxxxxx |
+| Description | xxxxxxxxxxxxxxxxxxxx |
 
 ## User profile
 
