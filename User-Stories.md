@@ -76,7 +76,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 02.01.01 |
-| Description |  |
+| Description |As a rider or driver, I want to see the status of a request that I am involved in User profile:6 status in Riders:  online, request pending, the request has been accepted, the driver has arrived, the riding started  5 status in Drivers:  online, accept a request, waiting for passengers, passengers picked up(the riding started).|
 
 ## User profile
 | Type | Description |
