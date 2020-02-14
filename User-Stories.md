@@ -197,6 +197,9 @@
 | -- | -- |
 | User Story ID | US 06.02.01 |
 | Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still.|
+| Risk Level | high |
+| Size | One day |
+
 
 ## Location
 <a id="711"/></a>
