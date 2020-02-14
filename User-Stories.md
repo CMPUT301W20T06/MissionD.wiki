@@ -163,6 +163,9 @@
 | -- | -- |
 | User Story ID | US 05.01.01 |
 | Description |As a driver, I want to accept a request I agree with and accept that offered payment upon completion: before I pick up a rider, I have to confirm this request and accept the estimated earning after I pick up the rider.  |
+| Risk Level | high |
+| Size | One day |
+
 
 <a id="521"/></a>
 | Type | Description |
