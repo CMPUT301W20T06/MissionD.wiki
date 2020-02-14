@@ -3,11 +3,20 @@
 Someone who drives a vehicle. In this app, it's the service provider as well.
 ### Rider 
 A person who travels along on a horse or bicycle.
+### extendability
+The ease with which a system or component can be modified to increase its storage or functional capacity
+The ease of adapting software products to changes of specification.
+### maintainability
+The ease with which a software system or component can be modified to correct faults, improve performance or other attributes, or adapt to a changed environment.
+### object-oriented design
+A software development technique in which a system or component is expressed in terms of objects and connections between those objects.
+### analysis
+The phase in the software life-cycle that emphasises on investigation of what the problem is rather than how a solution must be defined.
 
 # Reference and Useful Links
 https://dictionary.cambridge.org/dictionary/english/driver
 https://dictionary.cambridge.org/dictionary/english/rider
-
+http://soft.vub.ac.be/FFSE/SE-contents.html
 
 # License
 Copyright (c) 2020 CMPUT301W20T06
