@@ -43,6 +43,8 @@
 | Type | Description |
 | -- | -- | 
 | User Story ID | US 01.02.01 |
+| Risk Level | high |
+| Size | One day |
 | Description | As a rider, I want to see the current request I have open: After making a request, riders can see the estimated cost, start-position, end-position, and route in this request.|
 
 <a id="131"/></a>
