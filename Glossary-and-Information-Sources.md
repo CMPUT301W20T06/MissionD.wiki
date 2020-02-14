@@ -15,7 +15,7 @@ The phase in the software life-cycle that emphasises on investigation of what th
 
 # Reference and Useful Links
 https://dictionary.cambridge.org/dictionary/english/driver
-https://dictionary.cambridge.org/dictionary/english/rider
+https://dictionary.cambridge.org/dictionary/english/rider \
 http://soft.vub.ac.be/FFSE/SE-contents.html
 
 # License
