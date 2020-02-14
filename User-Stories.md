@@ -180,6 +180,8 @@
 | -- | -- |
 | User Story ID | US 05.03.01 |
 | Description |As a driver, I want to be notified if my ride offer was accepted: Drivers will be notified if riders double-check and confirm their payment.|
+| Risk Level | high |
+| Size | One day |
 
 ## Offline behavior
 <a id="611"/></a>
