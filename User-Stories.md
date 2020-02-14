@@ -110,8 +110,8 @@
 | -- | -- |
 | User Story ID | US 1.11.01 |
 | Description |As a rider, I want to rate a driver for his/her service thumbs up or thumbs down: after an order has been completed, riders can rate his or her drive by clicking the thumbs up button or thumbs down button.|
-| Risk Level | high |
-| Size | One day |
+| Risk Level | Low |
+| Size | Couple of hours |
 
 
 ## Status
@@ -120,7 +120,7 @@
 | -- | -- |
 | User Story ID | US 02.01.01 |
 | Description |As a rider or driver, I want to see the status of a request that I am involved in the User profile: six status in Riders:  online, a request pending, the request has been accepted, the driver has arrived, the riding started.  Five status in Drivers:  online, accept a request, waiting for passengers, passengers picked up(the riding started).|
-| Risk Level | high |
+| Risk Level | Medium |
 | Size | One day |
 
 ## User profile
@@ -128,8 +128,8 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.01.01 |
-| Description |As a user, I want a profile with a unique username and my contact information: use name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap).|
-| Risk Level | high |
+| Description |As a user, I want a profile with a unique username and my contact information: users name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap).|
+| Risk Level | Medium |
 | Size | One day |
 
 <a id="321"/></a>
@@ -137,15 +137,15 @@
 | -- | -- |
 | User Story ID | US 03.02.01 |
 | Description |As a user, I want to edit the contact information in my profile: contact information in DB can be changed.|
-| Risk Level | high |
-| Size | One day |
+| Risk Level | Low |
+| Size | Couple of hours |
 
 <a id="331"/></a>
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.03.01 |
 | Description |As a user, I want to, when a username is presented for a thing, retrieve and show its contact information: once username has been clicked, the window pops up. And the contact information about this user will show on this window.|
-| Risk Level | high |
+| Risk Level | Low |
 | Size | One day |
 
 ## Searching
@@ -154,8 +154,8 @@
 | -- | -- |
 | User Story ID | US 04.01.01 |
 | Description |As a driver, I want to browse and search for open requests by geo-location: When drivers click browse, then we make drivers' current position be the origin and search valid requests within XX km(developers can set it in the back-end).|
-| Risk Level | high |
-| Size | One day |
+| Risk Level | High |
+| Size | Couple of days |
 
 ## Accepting
 <a id="511"/></a>
@@ -163,7 +163,7 @@
 | -- | -- |
 | User Story ID | US 05.01.01 |
 | Description |As a driver, I want to accept a request I agree with and accept that offered payment upon completion: before I pick up a rider, I have to confirm this request and accept the estimated earning after I pick up the rider.  |
-| Risk Level | high |
+| Risk Level | High |
 | Size | One day |
 
 
@@ -172,7 +172,7 @@
 | -- | -- |
 | User Story ID | US 05.02.01 |
 | Description |As a driver, I want to view the currently active request: drivers are able to see how is the processing about this current active request.|
-| Risk Level | high |
+| Risk Level | High |
 | Size | One day |
 
 <a id="531"/></a>
@@ -180,7 +180,7 @@
 | -- | -- |
 | User Story ID | US 05.03.01 |
 | Description |As a driver, I want to be notified if my ride offer was accepted: Drivers will be notified if riders double-check and confirm their payment.|
-| Risk Level | high |
+| Risk Level | Low |
 | Size | One day |
 
 ## Offline behavior
@@ -189,7 +189,7 @@
 | -- | -- |
 | User Story ID | US 06.01.01 |
 | Description |As a driver, I want to see requests that I already accepted while offline: the status of this request should be kept to make sure drivers can see it still.|
-| Risk Level | high |
+| Risk Level | High |
 | Size | One day |
 
 <a id="621"/></a>
@@ -197,8 +197,8 @@
 | -- | -- |
 | User Story ID | US 06.02.01 |
 | Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still.|
-| Risk Level | high |
-| Size | One day |
+| Risk Level | High |
+| Size | Couple of days |
 
 
 ## Location
@@ -207,7 +207,7 @@
 | -- | -- |
 | User Story ID | US 07.01.01 |
 | Description |As a rider, I want to specify a start and end geo-locations on a map for a request: riders have an optional choice that they can move an icon on a map to chose start location and end location.|
-| Risk Level | high |
+| Risk Level | High |
 | Size | One day |
 
 <a id="721"/></a>
@@ -215,7 +215,7 @@
 | -- | -- |
 | User Story ID | US 07.02.01 |
 | Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders' start and end position.|
-| Risk Level | high |
+| Risk Level | Medium |
 | Size | One day |
 
 ## Payment
@@ -225,7 +225,7 @@
 | User Story ID | US 08.01.01 |
 | Description |As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them: riders are able to let drivers scan their generated QR Code according to the real cost in riding.|
 | Risk Level | high |
-| Size | One day |
+| Size | Two days |
 
 <a id="812"/></a>
 | Type | Description |
