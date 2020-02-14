@@ -13,3 +13,4 @@
 * [User Interface Mockup](https://github.com/CMPUT301W20T06/MissionD/wiki/User-Interface-Mockups)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T06/MissionD/wiki/Object-Oriented-Analysis)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T06/MissionD/wiki/Glossary-and-Information-Sources)
+* [Work Distribution](https://github.com/CMPUT301W20T06/MissionD/wiki/Work-Distribution)
