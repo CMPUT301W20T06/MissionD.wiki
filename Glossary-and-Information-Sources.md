@@ -1,6 +1,13 @@
 # Terminology
+### Diver
+Someone who drives a vehicle. In this app, it's the service provider as well.
+### Rider 
+A person who travels along on a horse or bicycle.
 
 # Reference and Useful Links
+https://dictionary.cambridge.org/dictionary/english/driver
+https://dictionary.cambridge.org/dictionary/english/rider
+
 
 # License
 Copyright (c) 2020 CMPUT301W20T06
