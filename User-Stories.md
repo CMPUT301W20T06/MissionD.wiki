@@ -188,7 +188,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.01.01 |
-| Description |As a driver, I want to see requests that I already accepted while offline: the status of this request should be kept to make sure drivers can see it still.|
+| Description |As a driver, I want to see requests that I already accepted while offline: the status of this request should be kept to make sure drivers can see it still. ✅❎(no connection)|
 | Risk Level | High |
 | Size | 1 |
 
@@ -196,7 +196,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 06.02.01 |
-| Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still.|
+| Description |As a rider, I want to see the current request, even if I am offline. the status of this request should be kept to make sure riders can see it still. ✅❎(no connection)|
 | Risk Level | High |
 | Size | 2 |
 
@@ -206,7 +206,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.01.01 |
-| Description |As a rider, I want to specify a start and end geo-locations on a map for a request: riders have an optional choice that they can move an icon on a map to chose start location and end location.|
+| Description |As a rider, I want to specify a start and end geo-locations on a map for a request: riders have an optional choice that they can move an icon on a map to chose start location and end location.✅❎|
 | Risk Level | High |
 | Size | 0.75 |
 
@@ -214,7 +214,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 07.02.01 |
-| Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders' start and end position.|
+| Description |As a driver, I want to view start and end geo-locations on a map for a request: drivers are able to see riders' start and end position.✅|
 | Risk Level | Medium |
 | Size | 0.75 |
 
@@ -223,7 +223,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.01.01 |
-| Description |As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them: riders are able to let drivers scan their generated QR Code according to the real cost in riding.|
+| Description |As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them: riders are able to let drivers scan their generated QR Code according to the real cost in riding.✅❎
 | Risk Level | High |
 | Size | 2 |
 
@@ -231,6 +231,6 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 08.02.01 |
-| Description |As a driver I want to scan my rider's QR-Bucks to get paid: drivers can earn money from scanning their riders' QR code.|
+| Description |As a driver I want to scan my rider's QR-Bucks to get paid: drivers can earn money from scanning their riders' QR code.✅❎|
 | Risk Level | High |
 | Size | 1 |
