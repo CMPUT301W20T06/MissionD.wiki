@@ -45,7 +45,7 @@
 | Type | Description |
 | -- | -- | 
 | User Story ID | US 01.02.01 |
-| Description | As a rider, I want to see the current request I have open: After making a request, riders can see the estimated cost, start-position, end-position, and route in this request.✅❎|
+| Description | As a rider, I want to see the current request I have open: After making a request, riders can see the estimated cost, start-position, end-position, and route in this request.✅❎(route)|
 | Risk Level | High |
 | Size | 1 |
 
@@ -53,7 +53,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.03.01 |
-| Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request, as well as riders.|
+| Description | As a rider, I want to be notified if my request is accepted: if a driver accepts a request. The rider who makes this request should get a notification that her or his request has been accepted. And now, they are able to see the driver information added in this request, as well as riders.❎|
 | Risk Level | Medium |
 | Size | 0.75 |
 
@@ -61,7 +61,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.04.01 |
-| Description | As a rider, I want to cancel requests: there are two cases about canceling. #1 rider cancels before pick up. #2 rider cancels before a driver accepted. if riders cancel a request, all information about this request should be discarded.|
+| Description | As a rider, I want to cancel requests: there are two cases about canceling. #1 rider cancels before pick up. #2 rider cancels before a driver accepted. if riders cancel a request, all information about this request should be discarded.❎|
 | Risk Level | Medium |
 | Size | 0.75 |
 
@@ -69,7 +69,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 01.05.01 |
-| Description |As a rider, I want to be able to phone or email the driver who accepted a request: if driver information is already in the request(done in 01.03.01), users can click drivers then the email, and phone number should pop up.|
+| Description |As a rider, I want to be able to phone or email the driver who accepted a request: if driver information is already in the request(done in 01.03.01), users can click drivers then the email, and phone number should pop up.❎|
 | Risk Level | Low |
 | Size | 0.5 |
 
