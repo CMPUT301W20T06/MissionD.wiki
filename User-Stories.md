@@ -128,7 +128,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.01.01 |
-| Description |As a user, I want a profile with a unique username and my contact information: users name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap)❎.|
+| Description |As a user, I want a profile with a unique username and my contact information: users name is unique, there is no repeated username in DB. Contact should correspond to the unique key user_name(in firebase hashmap)✅❎.|
 | Risk Level | Medium |
 | Size | 0.75 |
 
