@@ -136,7 +136,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.02.01 |
-| Description |As a user, I want to edit the contact information in my profile: contact information in DB can be changed.❎|
+| Description |As a user, I want to edit the contact information in my profile: contact information in DB can be changed.✅❎|
 | Risk Level | Low |
 | Size | 0.5 |
 
@@ -144,7 +144,7 @@
 | Type | Description |
 | -- | -- |
 | User Story ID | US 03.03.01 |
-| Description |As a user, I want to, when a username is presented for a thing, retrieve and show its contact information: once username has been clicked, the window pops up. And the contact information about this user will show on this window.❎|
+| Description |As a user, I want to, when a username is presented for a thing, retrieve and show its contact information: once username has been clicked, the window pops up. And the contact information about this user will show on this window.✅|
 | Risk Level | Low |
 | Size | 1 |
 
@@ -183,7 +183,7 @@
 | Risk Level | Low |
 | Size | 0.75 |
 
-## Offline behavior
+## Offline behaviour
 <a id="611"/></a>
 | Type | Description |
 | -- | -- |
